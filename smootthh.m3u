@@ -1,0 +1,405 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845453.png" group-title="FRANCE HEVC",##### GENERAL #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845453&extension=ts&play_token=QMf7TeCDOg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845452.png" group-title="FRANCE HEVC",FR - TF1 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845452&extension=ts&play_token=3BvdOTPNuS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1161549.png" group-title="FRANCE HEVC",FR - TF1+ STAR ACADEMY HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1161549&extension=ts&play_token=SI9IMyho81&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845450.png" group-title="FRANCE HEVC",FR - FRANCE 2 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845450&extension=ts&play_token=MM2o0EeW1R&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845449.png" group-title="FRANCE HEVC",FR - FRANCE 3 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845449&extension=ts&play_token=5paUp4nc1Q&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845447.png" group-title="FRANCE HEVC",FR - FRANCE 4 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845447&extension=ts&play_token=LM52EyIjdf&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845446.png" group-title="FRANCE HEVC",FR - FRANCE 5 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845446&extension=ts&play_token=UUFhOv9D14&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845445.png" group-title="FRANCE HEVC",FR - M6 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845445&extension=ts&play_token=n4ggRTdymy&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845444.png" group-title="FRANCE HEVC",FR - C8 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845444&extension=ts&play_token=zNerAGqX44&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845443.png" group-title="FRANCE HEVC",FR - W9 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845443&extension=ts&play_token=TmIGKikLAW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845442.png" group-title="FRANCE HEVC",FR - 6TER HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845442&extension=ts&play_token=NthIPimNY4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845441.png" group-title="FRANCE HEVC",FR - TF1 FILMS & SÉRIES HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845441&extension=ts&play_token=aNdIxeGEd5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845440.png" group-title="FRANCE HEVC",FR - TMC HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845440&extension=ts&play_token=MHrXC1oImG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/845439.png" group-title="FRANCE HEVC",FR - TMC +1 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=845439&extension=ts&play_token=Sj88Gg3pyU&sn2=
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/197/197560.png" group-title="FRANCE GÉNÉRAL",##### GENERAL HIGHT QUALITY FHD #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543281&extension=ts&play_token=5pzQfcqSge&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553959.png" group-title="FRANCE GÉNÉRAL",FR - TF1 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553959&extension=ts&play_token=DrXq0NQcBI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/778985.png" group-title="FRANCE GÉNÉRAL",FR - TF1 +1 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=778985&extension=ts&play_token=x5I6b5hBaT&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1161548.png" group-title="FRANCE GÉNÉRAL",FR - TF1+ STAR ACADEMY FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1161548&extension=ts&play_token=DoDjQ2HRnq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553960.png" group-title="FRANCE GÉNÉRAL",FR - FRANCE 2 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553960&extension=ts&play_token=qbcdaX5txH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553961.png" group-title="FRANCE GÉNÉRAL",FR - FRANCE 3 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553961&extension=ts&play_token=FaWPLOiy9G&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553962.png" group-title="FRANCE GÉNÉRAL",FR - FRANCE 4 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553962&extension=ts&play_token=ywNDEkR8yU&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553963.png" group-title="FRANCE GÉNÉRAL",FR - FRANCE 5 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553963&extension=ts&play_token=cmtM2b1ODx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553964.png" group-title="FRANCE GÉNÉRAL",FR - M6 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553964&extension=ts&play_token=mA7vDWgd3p&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553967.png" group-title="FRANCE GÉNÉRAL",FR - C8 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553967&extension=ts&play_token=zJKRmBbwx6&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553968.png" group-title="FRANCE GÉNÉRAL",FR - 6TER FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553968&extension=ts&play_token=lVRx5AZkNm&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553969.png" group-title="FRANCE GÉNÉRAL",FR - TF1 SERIES FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553969&extension=ts&play_token=3NEL3OatB4&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553979.png" group-title="FRANCE GÉNÉRAL",FR - CHERIE 25 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553979&extension=ts&play_token=7jtD1J6uLC&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553966.png" group-title="FRANCE GÉNÉRAL",FR - W9 FHD ◉
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553966&extension=ts&play_token=AIqDQQSK39&sn2=
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/197/197560.png" group-title="FRANCE SPORTS",##### FR SPORTS FHD #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=627493&extension=ts&play_token=SWxdxZOTTS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/1338925.png" group-title="FRANCE SPORTS",FR - CANAL+ CAN HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1338925&extension=ts&play_token=Wr0IYXmUd5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/770798.png" group-title="FRANCE SPORTS",FR - CANAL+ FOOT HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=770798&extension=ts&play_token=6BM1xvuFXl&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/807390.png" group-title="FRANCE SPORTS",FR - CANAL+ FOOT UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=807390&extension=ts&play_token=b6MvToT5Uo&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/770797.png" group-title="FRANCE SPORTS",FR - CANAL+ 360 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=770797&extension=ts&play_token=ZSXhHYPtAg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/807391.png" group-title="FRANCE SPORTS",FR - CANAL+ SPORT 360 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=807391&extension=ts&play_token=wMd4D7eHaf&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554024.png" group-title="FRANCE SPORTS",FR - RMC SPORT 1 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554024&extension=ts&play_token=3brakc1tlo&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/543386.png" group-title="FRANCE SPORTS",FR - RMC SPORT 1 FHD •
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543386&extension=ts&play_token=30KttGjHNq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554025.png" group-title="FRANCE SPORTS",FR - RMC SPORT 2 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554025&extension=ts&play_token=Dbi9kXSvBn&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/543390.png" group-title="FRANCE SPORTS",FR - RMC SPORT 3 LIVE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543390&extension=ts&play_token=dsBMkvFmpN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/543392.png" group-title="FRANCE SPORTS",FR - RMC SPORT 4 LIVE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543392&extension=ts&play_token=8fpf6nHaiI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/france/RMC-SPORT-LIVE.png" group-title="FRANCE SPORTS",FR - RMC SPORT LIVE 5 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543430&extension=ts&play_token=YGC4yX8qq0&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/543431.png" group-title="FRANCE SPORTS",FR - RMC SPORT LIVE 6 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543431&extension=ts&play_token=v35H4ad3bg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/543432.png" group-title="FRANCE SPORTS",FR - RMC SPORT LIVE 7 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543432&extension=ts&play_token=AoLpY91qSu&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150881.png" group-title="FRANCE CANAL+ LIVE",##### FR - CANAL+ LIVE #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150881&extension=ts&play_token=SSw1Ycq2U0&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150880.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 1
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150880&extension=ts&play_token=BMqq2N3Ebl&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150879.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 2
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150879&extension=ts&play_token=NO8mnxf2Ao&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150878.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 3
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150878&extension=ts&play_token=ITsgcUosOz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150877.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 4
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150877&extension=ts&play_token=WBCuVFbRmb&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150876.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 5
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150876&extension=ts&play_token=Kgm1OMjL7h&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150875.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 6
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150875&extension=ts&play_token=DeBDo09381&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150874.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 7
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150874&extension=ts&play_token=sK54RjKpaO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150873.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 8
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150873&extension=ts&play_token=81z7Jcm5HS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150872.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 9
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150872&extension=ts&play_token=CO5aNXllb2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150871.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 10
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150871&extension=ts&play_token=QhPJcKCweJ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150870.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 11
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150870&extension=ts&play_token=aIpGbYrDLg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150869.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 12
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150869&extension=ts&play_token=R2y0MQaAXN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/1150868.png" group-title="FRANCE CANAL+ LIVE",FR - CANAL+ LIVE 13
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1150868&extension=ts&play_token=5E2qaGnSgY&sn2=
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/197/197560.png" group-title="FRANCE CINEMA",##### CINEMA HIGHT QUALITY FHD #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=543588&extension=ts&play_token=MO2Ek9Ueov&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554001.png" group-title="FRANCE CINEMA",FR - CANAL+ FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554001&extension=ts&play_token=ltKCn9PD2U&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554002.png" group-title="FRANCE CINEMA",FR - CANAL+ CINEMA FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554002&extension=ts&play_token=Wqqxc2vo5q&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/960977.png" group-title="FRANCE CINEMA",FR - CANAL+ BOX OFFICE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=960977&extension=ts&play_token=W0eq5v47CT&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554004.png" group-title="FRANCE CINEMA",FR - CANAL+ FAMILY FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554004&extension=ts&play_token=EMD9TG0srP&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554009.png" group-title="FRANCE CINEMA",FR - CINE+ FRISSON FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554009&extension=ts&play_token=Bc8zw7sris&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554007.png" group-title="FRANCE CINEMA",FR - OCS FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554007&extension=ts&play_token=JapPTbLUB2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629709.png" group-title="FRANCE CINEMA",FR - CINE+ CLASSIC FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629709&extension=ts&play_token=IM0glBlvdi&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554008.png" group-title="FRANCE CINEMA",FR - CINE+ FESTIVAL FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554008&extension=ts&play_token=Jn8bagSdNN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554006.png" group-title="FRANCE CINEMA",FR - CINE+ EMOTION FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554006&extension=ts&play_token=6AJrLTZshH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629708.png" group-title="FRANCE CINEMA",FR - CINE+ FAMILY FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629708&extension=ts&play_token=sA3k6cwHVz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629710.png" group-title="FRANCE CINEMA",FR - OCS GEANTS FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629710&extension=ts&play_token=0Gjf8JUM5q&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554011.png" group-title="FRANCE CINEMA",FR - OCS MAX FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554011&extension=ts&play_token=Sxrs2uF2J7&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553974.png" group-title="FRANCE CINEMA",FR - ACTION FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553974&extension=ts&play_token=BADIvZ8z3j&sn2=
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/197/197560.png" group-title="FRANCE DOCUMENTAIRE",##### FRANCE DOCUMENTAIRE FHD #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=756672&extension=ts&play_token=wQd0hfngwH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554034.png" group-title="FRANCE DOCUMENTAIRE",FR - DISCOVERY CHANNEL FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554034&extension=ts&play_token=cA9LF7cXFh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554032.png" group-title="FRANCE DOCUMENTAIRE",FR - DISCOVERY ID FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554032&extension=ts&play_token=Y6zT4BVVFw&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554035.png" group-title="FRANCE DOCUMENTAIRE",FR - TLC FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554035&extension=ts&play_token=NJV5aB8Uwr&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554029.png" group-title="FRANCE DOCUMENTAIRE",FR - NATIONAL GEO FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554029&extension=ts&play_token=jcIj8jj5NP&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629706.png" group-title="FRANCE DOCUMENTAIRE",FR - NAT GEO WILD FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629706&extension=ts&play_token=RQo9WI2yx7&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554044.png" group-title="FRANCE DOCUMENTAIRE",FR - PLANETE + FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554044&extension=ts&play_token=JIMaIDHjRa&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554042.png" group-title="FRANCE DOCUMENTAIRE",FR - PLANETE AE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554042&extension=ts&play_token=Ofw4dZ9u2B&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554043.png" group-title="FRANCE DOCUMENTAIRE",FR - PLANETE CI FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554043&extension=ts&play_token=y7PD2tofNq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554037.png" group-title="FRANCE DOCUMENTAIRE",FR - HISTOIRE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554037&extension=ts&play_token=SUhgjFlTtN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554038.png" group-title="FRANCE DOCUMENTAIRE",FR - TOUTE L'HISTOIRE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554038&extension=ts&play_token=9a1WlJHqev&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/554028.png" group-title="FRANCE DOCUMENTAIRE",FR - RMC STORY FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=554028&extension=ts&play_token=LjwL3jNw8B&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629699.png" group-title="FRANCE DOCUMENTAIRE",FR - RMC DECOUVERTE FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629699&extension=ts&play_token=6XMgMd4uYu&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/629700.png" group-title="FRANCE DOCUMENTAIRE",FR - CANAL+ DOCS FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=629700&extension=ts&play_token=PbxXjwwqjx&sn2=
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/197/197560.png" group-title="FRANCE 4K",##### FRANCE 4K #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=756521&extension=ts&play_token=fbEqvZnWkt&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553660.png" group-title="FRANCE 4K",FR - TF1 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553660&extension=ts&play_token=KPyZiEh6Xc&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553661.png" group-title="FRANCE 4K",FR - FRANCE 2 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553661&extension=ts&play_token=cn3HBUI11K&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553662.png" group-title="FRANCE 4K",FR - FRANCE 3 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553662&extension=ts&play_token=wuQkzypejv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553663.png" group-title="FRANCE 4K",FR - FRANCE 4 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553663&extension=ts&play_token=hbLqxf4jVd&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553664.png" group-title="FRANCE 4K",FR - FRANCE 5 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553664&extension=ts&play_token=mtaUWeOYmh&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553665.png" group-title="FRANCE 4K",FR - M6 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553665&extension=ts&play_token=QQWme1yBZa&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553666.png" group-title="FRANCE 4K",FR - ARTE 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553666&extension=ts&play_token=vm1bh4UzcB&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553667.png" group-title="FRANCE 4K",FR - C8 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553667&extension=ts&play_token=6viBT0iAjI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553668.png" group-title="FRANCE 4K",FR - W9 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553668&extension=ts&play_token=Hm8xXdAAMc&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553669.png" group-title="FRANCE 4K",FR - TFX 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553669&extension=ts&play_token=Ooe3pDzISG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553670.png" group-title="FRANCE 4K",FR - TF1 SERIES 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553670&extension=ts&play_token=RkbzZeczW0&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553671.png" group-title="FRANCE 4K",FR - SYFY 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553671&extension=ts&play_token=iH4I0KOoQH&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/553672.png" group-title="FRANCE 4K",FR - TEVA 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=553672&extension=ts&play_token=5kpBfBBrUr&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178456.png" group-title="BEIN SPORTS 8K",####### BEIN SPORTS ᴴᴰ #######
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178456&extension=ts&play_token=NzTVbbL8Es&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178455.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS NEWS ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178455&extension=ts&play_token=L160yXcFiY&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1178454.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS GLOBAL ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178454&extension=ts&play_token=XSTwwAVFJG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178453.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 1 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178453&extension=ts&play_token=hIkidTCL2F&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178452.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 2 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178452&extension=ts&play_token=70okykcaYc&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178451.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 3 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178451&extension=ts&play_token=aFpY9dplcS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178450.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 4 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178450&extension=ts&play_token=64qBGOCNpq&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178449.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 5 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178449&extension=ts&play_token=XXm5mBlgKo&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178448.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 6 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178448&extension=ts&play_token=hXMwBEkKMv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178447.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 7 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178447&extension=ts&play_token=hXi4e3A3YP&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178446.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 8 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178446&extension=ts&play_token=YL87Anm9TK&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178445.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 9 ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178445&extension=ts&play_token=kzZVkRyoTJ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178444.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 1 XTRA ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178444&extension=ts&play_token=HNgA5raurS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1178443.png" group-title="BEIN SPORTS 8K",8K - BEIN SPORTS 2 XTRA ᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1178443&extension=ts&play_token=mORsOSlLXj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016905.png" group-title="BEIN SPORTS G",BEIN SPORTS NEWS ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016905&extension=ts&play_token=zu38Ot9oSG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016906.png" group-title="BEIN SPORTS G",BEIN SPORTS GLOBAL ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016906&extension=ts&play_token=CcYuufTpzd&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016907.png" group-title="BEIN SPORTS G",BEIN SPORTS1 ᵁᴴᴰ8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016907&extension=ts&play_token=c7tkNFp40n&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016908.png" group-title="BEIN SPORTS G",BEIN SPORTS2 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016908&extension=ts&play_token=PcCIrrx452&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016909.png" group-title="BEIN SPORTS G",BEIN SPORTS3 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016909&extension=ts&play_token=T2OblgnF6F&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016910.png" group-title="BEIN SPORTS G",BEIN SPORTS4 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016910&extension=ts&play_token=z3mboL79UN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016911.png" group-title="BEIN SPORTS G",BEIN SPORTS5 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016911&extension=ts&play_token=QN3FHyyBoE&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016912.png" group-title="BEIN SPORTS G",BEIN SPORTS6 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016912&extension=ts&play_token=jJV6n2tUIU&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016913.png" group-title="BEIN SPORTS G",BEIN SPORTS7 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016913&extension=ts&play_token=TxE5s7VrPx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016914.png" group-title="BEIN SPORTS G",BEIN SPORTS8 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016914&extension=ts&play_token=eDvKU0syvF&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016915.png" group-title="BEIN SPORTS G",BEIN SPORTS9 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016915&extension=ts&play_token=iieqk3Ghua&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016918.png" group-title="BEIN SPORTS G",BEIN SPORTS XTRA1 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016918&extension=ts&play_token=nxWQxl7JUj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016919.png" group-title="BEIN SPORTS G",BEIN SPORTS XTRA 2 ᵁᴴᴰ 8K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016919&extension=ts&play_token=wwRdalIjLG&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1016920.png" group-title="BEIN SPORTS G",BEIN SPORTS 1 ᵁᴴᴰ 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1016920&extension=ts&play_token=ZM6caEVQNB&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156649.png" group-title="BEIN SPORTS NX",BEIN SPORTS 1 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156649&extension=ts&play_token=SuIYNiiIZS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156648.png" group-title="BEIN SPORTS NX",BEIN SPORTS 2 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156648&extension=ts&play_token=ebyht1akFN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156647.png" group-title="BEIN SPORTS NX",BEIN SPORTS 3 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156647&extension=ts&play_token=aphpN6ru4x&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156646.png" group-title="BEIN SPORTS NX",BEIN SPORTS 4 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156646&extension=ts&play_token=3KxHY3RoKf&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156645.png" group-title="BEIN SPORTS NX",BEIN SPORTS 5 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156645&extension=ts&play_token=b619aEavyk&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156644.png" group-title="BEIN SPORTS NX",BEIN SPORTS 6 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156644&extension=ts&play_token=mnGhq3gx1X&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156643.png" group-title="BEIN SPORTS NX",BEIN SPORTS 7 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156643&extension=ts&play_token=o1TiYFBZwC&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156642.png" group-title="BEIN SPORTS NX",BEIN SPORTS 8 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156642&extension=ts&play_token=lVYrRjDTnw&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156641.png" group-title="BEIN SPORTS NX",BEIN SPORTS 9 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156641&extension=ts&play_token=7MZ5RXJb7V&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/1156640.png" group-title="BEIN SPORTS NX",BEIN SPORTS ENGLISH 1 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156640&extension=ts&play_token=t6QLrTxcN8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156639.png" group-title="BEIN SPORTS NX",BEIN SPORTS ENGLISH 2 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156639&extension=ts&play_token=3JKfelWWpe&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156638.png" group-title="BEIN SPORTS NX",BEIN SPORTS XTRA 1 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156638&extension=ts&play_token=yDu7S56VCn&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156637.png" group-title="BEIN SPORTS NX",BEIN SPORTS XTRA 2 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156637&extension=ts&play_token=sPxKmDmMBw&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1156636.png" group-title="BEIN SPORTS NX",BEIN SPORTS XTRA 3 720
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1156636&extension=ts&play_token=j0otkKNldK&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594520.png" group-title="BEIN SPORTS 4K",##### BEIN SPORTS HEVC #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594520&extension=ts&play_token=VuoTnIWqB9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOD.png" group-title="BEIN SPORTS 4K",TOD 360 ULTRA 4K ( EVENT ONLY )
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=973395&extension=ts&play_token=K9lpHrtHUN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/1096850.png" group-title="BEIN SPORTS 4K",BEIN SPORTS AR 4K [EVENT]
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1096850&extension=ts&play_token=MZgGNbQ4wM&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958682.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 1 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=958682&extension=ts&play_token=QKZgYBgYEm&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958683.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 2 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=958683&extension=ts&play_token=Dk4z2JwnaS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/958684.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 3 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=958684&extension=ts&play_token=VEBA4D7pJQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594516.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 1 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594516&extension=ts&play_token=RyrFsAMJjN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594515.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 2 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594515&extension=ts&play_token=j3JopBsbDs&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594514.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 3 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594514&extension=ts&play_token=xPWmdz4sJ9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594513.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 4 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594513&extension=ts&play_token=tIEr92HSDN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594512.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 5 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594512&extension=ts&play_token=L6HnEQYkt9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594511.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 6 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594511&extension=ts&play_token=0unI1yXDhz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594510.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 7 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594510&extension=ts&play_token=qw1PRuPnI1&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/594518.png" group-title="BEIN SPORTS 4K",BEIN SPORTS 8 HEVC
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=594518&extension=ts&play_token=R4pReL2C3O&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987846.png" group-title="BEIN SPORTS ᵁᴴᴰ",##### BEIN SPORTS ᵁᴴᴰ #####
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987846&extension=ts&play_token=Z9npOOTksd&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987845.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 1 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987845&extension=ts&play_token=Iir2cWP2Gy&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987844.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 2 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987844&extension=ts&play_token=87hVnneCxO&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987843.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 3 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987843&extension=ts&play_token=4XVnglVji6&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987842.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 4 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987842&extension=ts&play_token=98sFl04UDW&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987841.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 5 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987841&extension=ts&play_token=AdZcf9y3Tn&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987840.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 6 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987840&extension=ts&play_token=li4X7YIeTg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987839.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 7 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987839&extension=ts&play_token=GxgFytWnjP&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987838.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 8 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987838&extension=ts&play_token=61e1edhx85&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987837.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS 9 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987837&extension=ts&play_token=PuujP1u6o9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987836.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS XTRA 1 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987836&extension=ts&play_token=N6uOazoWPu&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987835.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS XTRA 2 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987835&extension=ts&play_token=JqhFPzbrz0&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987834.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS XTRA 3 ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987834&extension=ts&play_token=85ZVSPNlXc&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/bein/987833.png" group-title="BEIN SPORTS ᵁᴴᴰ",AR - BEIN SPORTS AFC ᵁᴴᴰ
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=987833&extension=ts&play_token=7uEn957zem&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 1 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1341000&extension=ts&play_token=znBQEv2UqC&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 2 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340999&extension=ts&play_token=Sj5LvzSomb&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 3 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340998&extension=ts&play_token=RvpAcHAxCP&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 4 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340997&extension=ts&play_token=KTi5tRaZ8s&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 5 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340996&extension=ts&play_token=W7GlW8A4aL&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 6 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340995&extension=ts&play_token=RIRg02ESOx&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 1 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340994&extension=ts&play_token=SgieryFTM9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 2 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340993&extension=ts&play_token=zejtYdEfn8&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 3 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340992&extension=ts&play_token=q6tIURRuz3&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-SPORT.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 4 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340991&extension=ts&play_token=1te9e1kE0S&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 5 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340990&extension=ts&play_token=JB0918xLdQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 6 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340989&extension=ts&play_token=gKq0Nf9Pg2&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 1 SD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340988&extension=ts&play_token=5BgD2VgxnA&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/EUROPE/ALWAN-TURKEY.png" group-title="Alwan film  SPORT",AR - ALWAN SPORT 2 SD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1340987&extension=ts&play_token=pIOwAm4yto&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761731.png" group-title="STARZPLAY / AD SPORTS",###### STARZPLAY SPORT ######
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761731&extension=ts&play_token=MymfAalorb&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/977634.png" group-title="STARZPLAY / AD SPORTS",AR - ARABIC UFC EVENT 1 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=977634&extension=ts&play_token=VBwh1IyYw9&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/977635.png" group-title="STARZPLAY / AD SPORTS",AR - ARABIC UFC EVENT 2 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=977635&extension=ts&play_token=e6twv3qcvz&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/994802.png" group-title="STARZPLAY / AD SPORTS",AR - ARABIC UFC EVENT 3 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=994802&extension=ts&play_token=6894VoTicg&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765041.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORTS 1 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=765041&extension=ts&play_token=yjHQydzDr3&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761732.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORT 1 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761732&extension=ts&play_token=9ejH1eZ07B&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765042.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORTS 2 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=765042&extension=ts&play_token=AochoZTva5&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761733.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORT 2 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761733&extension=ts&play_token=AGR1PQzw7M&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/765043.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORTS 3 UHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=765043&extension=ts&play_token=k0w6QYfXtQ&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761734.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORT 3 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761734&extension=ts&play_token=PtdH0LuTec&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761735.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORT 1 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761735&extension=ts&play_token=c6QUvjlttj&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/761736.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / AD SPORT 5 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=761736&extension=ts&play_token=HEKMqH8A3Z&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/767232.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / CRLIFE 1 FHD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=767232&extension=ts&play_token=rCsyLMuxNs&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/766017.png" group-title="STARZPLAY / AD SPORTS",AR - STARZPLAY / CRLIFE 1 HD
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=766017&extension=ts&play_token=E8cTuuXroS&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR - ALWAN TURKEY 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388728&extension=ts&play_token=zg48Bjnzlv&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR -  ALWAN MOSALSALAT 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388727&extension=ts&play_token=iVsB8i5Dib&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR - ALWAN ATFAL 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388726&extension=ts&play_token=C0P6neZv42&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR - ALWAN ALWATHAEQYE 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388725&extension=ts&play_token=3vVek6eThN&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR - ALWAN AFLAM 2 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388724&extension=ts&play_token=50XbH2mraI&sn2=
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ARABICNEW/ALWAN.png" group-title="Alwan film ",AR - ALWAN AFLAM 1 4K
+http://smootv1.xyz:80/play/live.php?mac=00:1A:79:31:3F:57&stream=1388723&extension=ts&play_token=ouep1hsplO&sn2=
